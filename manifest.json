@@ -1,0 +1,23 @@
+{
+  "id": "./index.html",
+  "name": "Classe 3CIA",
+  "short_name": "3CIA",
+  "description": "Orario, e-mail dei docenti, link utili e bacheca della classe 3CIA.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eceef1",
+  "theme_color": "#eceef1",
+  "icons": [
+    { "src": "img_3cia/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img_3cia/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img_3cia/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Orario", "url": "./orario.html" },
+    { "name": "Bacheca", "url": "./bacheca.html" },
+    { "name": "E-mail docenti", "url": "./email.html" }
+  ]
+}
